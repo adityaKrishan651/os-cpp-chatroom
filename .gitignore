@@ -1,2 +1,22 @@
-client
+# Binaries
 server
+client
+
+# Objects and Archives
+*.o
+*.a
+*.so
+
+# Logs and Data
+chat_log.txt
+users.txt
+
+# File Transfer Directories
+uploads/*
+downloads/*
+!uploads/.gitkeep
+!downloads/.gitkeep
+
+# OS-specific
+.DS_Store
+*.swp
